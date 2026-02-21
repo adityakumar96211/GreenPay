@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "78512089012",
+    "firebase_url": "https://greenpay-929ed-default-rtdb.firebaseio.com",
+    "project_id": "greenpay-929ed",
+    "storage_bucket": "greenpay-929ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:78512089012:android:4b2abc49177d5edbf9b4e1",
+        "android_client_info": {
+          "package_name": "com.example.greenpay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "78512089012-ji3hj6kgklqsgpqm23r874oo9g1bk0e9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.greenpay",
+            "certificate_hash": "9f63d484c3be503c2444516f02ba9291cac0053a"
+          }
+        },
+        {
+          "client_id": "78512089012-411h3s2iv6di5utg58pomsm4bnnac40v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWrCf27I41Yxv0C5GKvUfVWtrCN8k_EsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "78512089012-411h3s2iv6di5utg58pomsm4bnnac40v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

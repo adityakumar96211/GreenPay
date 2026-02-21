@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Authentic UPI branding: Slanted bars with precise proportions -->
+    <!-- Top Bar (Orange) -->
+    <path
+        android:fillColor="#F47920"
+        android:pathData="M38,25 L58,25 L50,45 L30,45 Z" />
+    <!-- Bottom Bar (Green) -->
+    <path
+        android:fillColor="#097939"
+        android:pathData="M28,50 L48,50 L40,70 L20,70 Z" />
+    <!-- UPI Text part (Blue) -->
+    <path
+        android:fillColor="#005696"
+        android:pathData="M55,30 L62,30 L62,65 L55,65 Z M65,30 L78,30 C82,30 85,33 85,38 C85,43 82,46 78,46 L72,46 L72,65 L65,65 Z M72,36 L78,36 C79,36 80,37 80,38 C80,39 79,40 78,40 L72,40 Z M88,30 L95,30 L95,65 L88,65 Z" />
+</vector>

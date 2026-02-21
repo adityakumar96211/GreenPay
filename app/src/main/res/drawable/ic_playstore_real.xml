@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Authentic Google Play Logo Segments -->
+    <!-- Blue (Left) -->
+    <path
+        android:fillColor="#00A1F1"
+        android:pathData="M7,2.5c-0.6,0 -1.1,0.3 -1.4,0.8c-0.1,0.2 -0.1,0.4 -0.1,0.7v40c0,0.3 0,0.5 0.1,0.7c0.3,0.5 0.8,0.8 1.4,0.8c0.2,0 0.4,0 0.6,-0.1l20.4,-20.7L7,2.5z" />
+    <!-- Red (Top) -->
+    <path
+        android:fillColor="#F65314"
+        android:pathData="M36.4,14.6L7.6,3.1C7.4,3 7.2,3 7,3c-0.2,0 -0.4,0 -0.6,0.1l21.6,20.9L36.4,14.6z" />
+    <!-- Green (Bottom) -->
+    <path
+        android:fillColor="#7CBB00"
+        android:pathData="M28,24L6.4,44.9c0.2,0.1 0.4,0.1 0.6,0.1c0.2,0 0.4,0 0.6,-0.1l28.8,-11.5L28,24z" />
+    <!-- Yellow (Right) -->
+    <path
+        android:fillColor="#FFBB00"
+        android:pathData="M42.4,18.6l-6,2.4L28,24l8.4,10.6l6,-2.4c1.1,-0.4 1.6,-1.4 1.6,-2.2C44,20 43.5,19 42.4,18.6z" />
+</vector>

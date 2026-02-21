@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Leaf Icon for GreenPay -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20c0,0 -15,15 -15,25c0,8.28 6.72,15 15,15s15,-6.72 15,-15C69,35 54,20 54,20z M54,54c-4.97,0 -9,-4.03 -9,-9c0,-4.97 4.03,-9 9,-9s9,4.03 9,9C63,49.97 58.97,54 54,54z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,65c-10,0 -20,5 -20,15v8h40v-8C74,70 64,65 54,65z" />
+</vector>
